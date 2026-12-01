@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "renovate/node-24.x",
+  "branchSlug": "renovate-node-24.x-c86cc79a7a748664",
+  "runKey": "46664215748-attempt-1",
+  "runId": "46664215748",
+  "runAttempt": "1",
+  "sha": "db0e575a6f2db30caa7dd5c5138eb4e802463a3d",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/46664215748/attempts/1",
+  "createdAt": "2026-12-01T14:19:52.351Z"
+}
