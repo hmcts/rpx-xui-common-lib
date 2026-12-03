@@ -1,6 +1,6 @@
 {
   "name": "@hmcts/rpx-xui-common-lib",
-  "version": "3.2.30-innerHtml-update",
+  "version": "3.2.29-srt-rc1",
   "engines": {
     "node": ">=24.22.2"
   },
