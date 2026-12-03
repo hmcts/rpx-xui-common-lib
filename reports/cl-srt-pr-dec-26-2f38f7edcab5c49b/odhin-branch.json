@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "cl-srt-pr-dec-26",
       "branchSlug": "cl-srt-pr-dec-26-2f38f7edcab5c49b",
+      "runKey": "47124149807-attempt-1",
+      "runId": "47124149807",
+      "runAttempt": "1",
+      "sha": "ea7512dbe615e36bd54650aa0ff411b4d2a13995",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/47124149807/attempts/1",
+      "createdAt": "2026-12-03T14:21:37.956Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "cl-srt-pr-dec-26",
+      "branchSlug": "cl-srt-pr-dec-26-2f38f7edcab5c49b",
       "runKey": "46939341771-attempt-1",
       "runId": "46939341771",
       "runAttempt": "1",
