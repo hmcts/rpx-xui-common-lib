@@ -50,6 +50,19 @@ describe('UserDetailsComponent', () => {
     expect(title.textContent).toContain('Test Warning Title');
   });
 
+  it('should hide the warning icon from screen readers and provide warning text', () => {
+    component.warningTitle = 'Test Warning Title';
+    fixture.detectChanges();
+
+    const warning = fixture.nativeElement.querySelector('.govuk-warning-text');
+    const icon = warning.querySelector('.govuk-warning-text__icon');
+    const fallback = warning.querySelector('.govuk-warning-text__text .govuk-visually-hidden');
+
+    expect(icon.getAttribute('aria-hidden')).toBe('true');
+    expect(fallback).not.toBeNull();
+    expect(fallback.textContent).toBe('Warning');
+  });
+
   it('should show reinvite button as user.resendInvite is true', () => {
     component.user.resendInvite = true;
     fixture.detectChanges();
