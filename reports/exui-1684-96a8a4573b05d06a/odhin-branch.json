@@ -1,0 +1,18 @@
+{
+  "rawBranch": "exui-1684",
+  "slug": "exui-1684-96a8a4573b05d06a",
+  "runs": [
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "exui-1684",
+      "branchSlug": "exui-1684-96a8a4573b05d06a",
+      "runKey": "47326419819-attempt-1",
+      "runId": "47326419819",
+      "runAttempt": "1",
+      "sha": "05da15a7d579dbc2372f6febb11793043652aa3b",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/47326419819/attempts/1",
+      "createdAt": "2026-12-04T11:45:03.896Z"
+    }
+  ]
+}
