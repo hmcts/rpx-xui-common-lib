@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "renovate/angular-cli-monorepo",
       "branchSlug": "renovate-angular-cli-monorepo-434f52d72bdf7124",
+      "runKey": "48116807803-attempt-1",
+      "runId": "48116807803",
+      "runAttempt": "1",
+      "sha": "b3fcccf4e416efeda08b39b0bc1af0ef13e77e25",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/48116807803/attempts/1",
+      "createdAt": "2026-12-08T17:30:22.527Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "renovate/angular-cli-monorepo",
+      "branchSlug": "renovate-angular-cli-monorepo-434f52d72bdf7124",
       "runKey": "44327756780-attempt-1",
       "runId": "44327756780",
       "runAttempt": "1",
