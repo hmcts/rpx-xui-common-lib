@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "exui-5598-welsh-translation",
       "branchSlug": "exui-5598-welsh-translation-c91169ad52400c48",
+      "runKey": "48603123705-attempt-1",
+      "runId": "48603123705",
+      "runAttempt": "1",
+      "sha": "7b961f61c5a717be5b5fc5aba93d7fa6685321ba",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/48603123705/attempts/1",
+      "createdAt": "2026-12-10T17:33:09.505Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "exui-5598-welsh-translation",
+      "branchSlug": "exui-5598-welsh-translation-c91169ad52400c48",
       "runKey": "48060876851-attempt-1",
       "runId": "48060876851",
       "runAttempt": "1",
