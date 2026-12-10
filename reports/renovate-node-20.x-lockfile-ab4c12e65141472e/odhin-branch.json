@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "renovate/node-20.x-lockfile",
       "branchSlug": "renovate-node-20.x-lockfile-ab4c12e65141472e",
+      "runKey": "48603814312-attempt-1",
+      "runId": "48603814312",
+      "runAttempt": "1",
+      "sha": "3e62f0b48a92a4756c83f296c0d13ca55a4e3773",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/48603814312/attempts/1",
+      "createdAt": "2026-12-10T17:34:08.996Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "renovate/node-20.x-lockfile",
+      "branchSlug": "renovate-node-20.x-lockfile-ab4c12e65141472e",
       "runKey": "46663985029-attempt-1",
       "runId": "46663985029",
       "runAttempt": "1",
