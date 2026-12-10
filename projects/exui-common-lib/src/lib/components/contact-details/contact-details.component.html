@@ -13,7 +13,7 @@
       <div class="contactDetails"><span class="govuk-!-font-weight-bold">{{'Contact:' | rpxTranslate}} </span> <a rel="external" href="{{ data.contactDetails.contactLink }}">{{ data.contactDetails.name | rpxTranslate }}</a></div>
     }
     @if (data.phone) {
-      <div class="phone"><span class="govuk-!-font-weight-bold">{{'Phone:' | rpxTranslate}} </span>{{ data.phone }}</div>
+      <div class="phone"><span class="govuk-!-font-weight-bold">{{'Phone:' | rpxTranslate}} </span>{{ data.phone | rpxTranslate }}</div>
     }
     @if (data.openingTimes) {
       <div class="opening-times"><span class="govuk-!-font-weight-bold">{{'Opening times:' | rpxTranslate }} </span>{{ data.openingTimes | rpxTranslate }}</div>
