@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "renovate/launchdarkly-js-client-sdk-3.x",
+  "branchSlug": "renovate-launchdarkly-js-client-sdk-3.x-50b5a51d3ba2f7d0",
+  "runKey": "48763252927-attempt-1",
+  "runId": "48763252927",
+  "runAttempt": "1",
+  "sha": "dad1f6a99e021586f19274ea64e0cc1e45a10b73",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/48763252927/attempts/1",
+  "createdAt": "2026-12-11T10:31:52.003Z"
+}
