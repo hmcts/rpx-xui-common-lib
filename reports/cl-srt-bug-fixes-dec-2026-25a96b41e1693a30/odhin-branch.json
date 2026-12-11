@@ -1,0 +1,18 @@
+{
+  "rawBranch": "cl-srt-bug-fixes-dec-2026",
+  "slug": "cl-srt-bug-fixes-dec-2026-25a96b41e1693a30",
+  "runs": [
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "cl-srt-bug-fixes-dec-2026",
+      "branchSlug": "cl-srt-bug-fixes-dec-2026-25a96b41e1693a30",
+      "runKey": "48784385559-attempt-1",
+      "runId": "48784385559",
+      "runAttempt": "1",
+      "sha": "dbf7973b51f37bf152420bda7f56e0559f48861c",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/48784385559/attempts/1",
+      "createdAt": "2026-12-11T12:50:42.545Z"
+    }
+  ]
+}
