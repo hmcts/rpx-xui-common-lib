@@ -1,16 +1,18 @@
-@use "govuk-frontend/dist/govuk/base" as *;
-
 .govuk-case-header {
-  border-top: 1px solid govuk-colour("black", $variant: "tint-80");
+  border-top: 1px solid #bfc1c3;
 }
 .govuk-case-title {
-  @include govuk-font($size: 24, $weight: bold);
-  color: govuk-colour("blue");
+  font-family: "nta", Arial, sans-serif;
+  font-size: 24px;
+  color: #005ea5;
+  font-weight: bold;
   padding-left: 0;
 }
 .govuk-case-sub-title {
-  @include govuk-font($size: 16);
-  color: $govuk-secondary-text-colour;
+  font-family: "nta", Arial, sans-serif;
+  font-size: 1rem !important;
+  color: #6f777b;
+  font-weight: 400;
   padding-left: 0;
 }
 .govuk-grid-row {
@@ -49,11 +51,13 @@
   width: 12%;
 }
 .govuk-div-align-left {
-  @include govuk-font($size: 19);
+  font-family: "nta", Arial, sans-serif;
+  font-size: 1.1875rem !important;
+  line-height: 1.31579 !important;
   text-align: left;
   margin-bottom: 20px;
   padding-left: 0;
-  color: $govuk-text-colour;
+  color: #0b0c0c;
 }
 .govuk-accordion__section-header {
   border-top: 0;
