@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "test/EXUI-5327-lookup-composition-ids",
       "branchSlug": "test-exui-5327-lookup-composition-ids-9c3940273046165d",
+      "runKey": "48916524503-attempt-1",
+      "runId": "48916524503",
+      "runAttempt": "1",
+      "sha": "3113fd62305365f0e3ede51c9de7a9effbba4309",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/48916524503/attempts/1",
+      "createdAt": "2026-12-12T02:13:19.094Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "test/EXUI-5327-lookup-composition-ids",
+      "branchSlug": "test-exui-5327-lookup-composition-ids-9c3940273046165d",
       "runKey": "44272190450-attempt-1",
       "runId": "44272190450",
       "runAttempt": "1",
