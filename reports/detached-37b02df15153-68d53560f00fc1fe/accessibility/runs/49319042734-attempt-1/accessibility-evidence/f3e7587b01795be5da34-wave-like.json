@@ -1,0 +1,96 @@
+{
+  "url": "http://localhost:4200/coverage/advanced-filter?contract=text&persistence=session",
+  "violationCount": 3,
+  "pageSnapshot": {
+    "title": "RpxXuiCommonLib",
+    "headings": [
+      {
+        "level": 1,
+        "text": "Advanced filter contracts"
+      },
+      {
+        "level": 3,
+        "text": "Name"
+      },
+      {
+        "level": 3,
+        "text": "Email"
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "main",
+        "text": "Advanced filter contracts Name Error: Enter at least three characters Email Error: Enter a valid email Apply advanced filtersnull[ { \"name\": \"name\", \"error\": \"E"
+      }
+    ],
+    "order": [
+      {
+        "type": "link",
+        "name": "Skip to main content",
+        "selector": "a"
+      },
+      {
+        "type": "text input",
+        "name": "Name",
+        "selector": "#name"
+      },
+      {
+        "type": "email input",
+        "name": "Email",
+        "selector": "#email"
+      },
+      {
+        "type": "button",
+        "name": "Apply advanced filters",
+        "selector": "#applyFilter"
+      }
+    ]
+  },
+  "violations": [
+    {
+      "rule": "heading-order",
+      "message": "Heading level jumps from h1 to h3.",
+      "selector": "#name-label",
+      "html": "<h3 style=\"margin-bottom: 0!important;\" class=\"govuk-heading-s\" id=\"name-label\"> Name </h3>",
+      "codeLocation": {
+        "tag": "h3",
+        "id": "name-label",
+        "classes": "govuk-heading-s",
+        "accessibleName": "Name",
+        "nearestHeading": "h1: Advanced filter contracts",
+        "nearestLandmark": "main #main-content .govuk-width-container.govuk-main-wrapper"
+      },
+      "advice": "Check whether the heading hierarchy represents the content. Use nested levels for subsections; do not insert empty headings just to satisfy the check."
+    },
+    {
+      "rule": "duplicate-id",
+      "message": "Duplicate id \"name\" appears 2 times.",
+      "selector": "#name",
+      "html": "<div class=\"govuk-form-group xui-generic-filter form-group-error\" id=\"name\"><div class=\"xui-generic-filter__field-title\"><h3 style=\"margin-bottom: 0!important;\" class=\"govuk-heading-s\" id=\"name-label\"> Name </h3><!--container--></div><!--container--><!--container--><!--container--><span class=\"govuk-error-message\" id=\"name-error\"><span class=\"govuk-visually-hidden\">Error:</span> Enter at least three characters </span><!--container--><!--container--><!--container--><div class=\"govuk-body\"><!--con",
+      "codeLocation": {
+        "tag": "div",
+        "id": "name",
+        "classes": "govuk-form-group xui-generic-filter form-group-error",
+        "accessibleName": "Name Error: Enter at least three characters",
+        "nearestHeading": "h1: Advanced filter contracts",
+        "nearestLandmark": "main #main-content .govuk-width-container.govuk-main-wrapper"
+      },
+      "advice": "Make the id unique in the template, then update label for, aria-describedby, aria-labelledby, and error-summary links."
+    },
+    {
+      "rule": "duplicate-id",
+      "message": "Duplicate id \"email\" appears 2 times.",
+      "selector": "#email",
+      "html": "<div class=\"govuk-form-group xui-generic-filter\" id=\"email\"><div class=\"xui-generic-filter__field-title\"><h3 style=\"margin-bottom: 0!important;\" class=\"govuk-heading-s\" id=\"email-label\"> Email </h3><!--container--></div><!--container--><!--container--><!--container--><!--container--><!--container--><span class=\"govuk-error-message\" id=\"email-error\"><span class=\"govuk-visually-hidden\">Error:</span> Enter a valid email </span><!--container--><div class=\"govuk-body\"><!--container--><!--container-->",
+      "codeLocation": {
+        "tag": "div",
+        "id": "email",
+        "classes": "govuk-form-group xui-generic-filter",
+        "accessibleName": "Email Error: Enter a valid email",
+        "nearestHeading": "h3: Name",
+        "nearestLandmark": "main #main-content .govuk-width-container.govuk-main-wrapper"
+      },
+      "advice": "Make the id unique in the template, then update label for, aria-describedby, aria-labelledby, and error-summary links."
+    }
+  ]
+}

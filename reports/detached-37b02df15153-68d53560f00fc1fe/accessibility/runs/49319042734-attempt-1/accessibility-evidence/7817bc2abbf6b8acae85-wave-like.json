@@ -1,0 +1,62 @@
+{
+  "url": "http://localhost:4200/coverage/advanced-filter?contract=limits&persistence=session",
+  "violationCount": 1,
+  "pageSnapshot": {
+    "title": "RpxXuiCommonLib",
+    "headings": [
+      {
+        "level": 1,
+        "text": "Advanced filter contracts"
+      },
+      {
+        "level": 3,
+        "text": "Categories"
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "main",
+        "text": "Advanced filter contracts Categories Error: Choose at most one category Civil categoryFamily categoryApply advanced filtersnullnull"
+      }
+    ],
+    "order": [
+      {
+        "type": "link",
+        "name": "Skip to main content",
+        "selector": "a"
+      },
+      {
+        "type": "checkbox input",
+        "name": "Civil category",
+        "selector": "#checkbox_categoriescivil"
+      },
+      {
+        "type": "checkbox input",
+        "name": "Family category",
+        "selector": "#checkbox_categoriesfamily"
+      },
+      {
+        "type": "button",
+        "name": "Apply advanced filters",
+        "selector": "#applyFilter"
+      }
+    ]
+  },
+  "violations": [
+    {
+      "rule": "heading-order",
+      "message": "Heading level jumps from h1 to h3.",
+      "selector": "#categories-label",
+      "html": "<h3 style=\"margin-bottom: 0!important;\" class=\"govuk-heading-s\" id=\"categories-label\"> Categories </h3>",
+      "codeLocation": {
+        "tag": "h3",
+        "id": "categories-label",
+        "classes": "govuk-heading-s",
+        "accessibleName": "Categories",
+        "nearestHeading": "h1: Advanced filter contracts",
+        "nearestLandmark": "main #main-content .govuk-width-container.govuk-main-wrapper"
+      },
+      "advice": "Check whether the heading hierarchy represents the content. Use nested levels for subsections; do not insert empty headings just to satisfy the check."
+    }
+  ]
+}

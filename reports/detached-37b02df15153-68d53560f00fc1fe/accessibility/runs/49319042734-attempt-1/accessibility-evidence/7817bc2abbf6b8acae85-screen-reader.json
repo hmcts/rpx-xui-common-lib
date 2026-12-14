@@ -1,0 +1,270 @@
+{
+  "url": "http://localhost:4200/coverage/advanced-filter?contract=limits&persistence=session",
+  "violations": [],
+  "snapshot": {
+    "title": "RpxXuiCommonLib",
+    "headings": [
+      {
+        "level": 1,
+        "text": "Advanced filter contracts"
+      },
+      {
+        "level": 3,
+        "text": "Categories"
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "main",
+        "name": "Advanced filter contracts Categories Error: Choose at most one category Civil categoryFamily categoryApply advanced filtersnullnull",
+        "selector": "#main-content"
+      }
+    ],
+    "keyboardOrder": [
+      {
+        "type": "link",
+        "name": "Skip to main content",
+        "selector": "a",
+        "tabIndex": 0
+      },
+      {
+        "type": "checkbox input",
+        "name": "Civil category",
+        "selector": "#checkbox_categoriescivil",
+        "tabIndex": 0
+      },
+      {
+        "type": "checkbox input",
+        "name": "Family category",
+        "selector": "#checkbox_categoriesfamily",
+        "tabIndex": 0
+      },
+      {
+        "type": "button",
+        "name": "Apply advanced filters",
+        "selector": "#applyFilter",
+        "tabIndex": 0
+      }
+    ],
+    "liveRegions": [],
+    "url": "http://localhost:4200/coverage/advanced-filter?contract=limits&persistence=session",
+    "axTree": [
+      {
+        "role": "RootWebArea",
+        "name": "RpxXuiCommonLib"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "link",
+        "name": "Skip to main content"
+      },
+      {
+        "role": "main",
+        "name": ""
+      },
+      {
+        "role": "StaticText",
+        "name": "Skip to main content"
+      },
+      {
+        "role": "heading",
+        "name": "Advanced filter contracts"
+      },
+      {
+        "role": "form",
+        "name": ""
+      },
+      {
+        "role": "status",
+        "name": ""
+      },
+      {
+        "role": "status",
+        "name": ""
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Skip to main content"
+      },
+      {
+        "role": "StaticText",
+        "name": "Advanced filter contracts"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "separator",
+        "name": ""
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "StaticText",
+        "name": "null"
+      },
+      {
+        "role": "StaticText",
+        "name": "null"
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Advanced filter contracts"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "heading",
+        "name": "Categories"
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "group",
+        "name": "Categories"
+      },
+      {
+        "role": "button",
+        "name": "Apply advanced filters"
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "null"
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "null"
+      },
+      {
+        "role": "StaticText",
+        "name": "Categories"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "StaticText",
+        "name": " "
+      },
+      {
+        "role": "InlineTextBox",
+        "name": " "
+      },
+      {
+        "role": "StaticText",
+        "name": "Error:"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "StaticText",
+        "name": " "
+      },
+      {
+        "role": "InlineTextBox",
+        "name": " "
+      },
+      {
+        "role": "StaticText",
+        "name": "Choose at most one category"
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "generic",
+        "name": ""
+      },
+      {
+        "role": "StaticText",
+        "name": "Apply advanced filters"
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Categories"
+      },
+      {
+        "role": "InlineTextBox",
+        "name": " "
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Error:"
+      },
+      {
+        "role": "InlineTextBox",
+        "name": " "
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Choose at most one category"
+      },
+      {
+        "role": "checkbox",
+        "name": "Civil category"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "checkbox",
+        "name": "Family category"
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "none",
+        "name": ""
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Apply advanced filters"
+      }
+    ]
+  }
+}

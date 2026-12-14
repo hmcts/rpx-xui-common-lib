@@ -1,0 +1,25 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-a4b13bc69a6f29f33f29",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "wave-like",
+  "feature": "lifecycle",
+  "pageState": "standalone bilingual service message",
+  "violationCount": 0,
+  "rules": [],
+  "targets": [],
+  "testTitle": "lifecycle — standalone bilingual service message",
+  "attachmentPrefix": "wave-like",
+  "status": "passed",
+  "htmlFileName": "7e17cb8a33414ba58576-wave-like.html",
+  "jsonFileName": "7e17cb8a33414ba58576-wave-like.json",
+  "screenshotFileName": "7e17cb8a33414ba58576-wave-like.png",
+  "findings": [],
+  "assetFileNames": [
+    "7e17cb8a33414ba58576-wave-like-style-1.css"
+  ]
+}

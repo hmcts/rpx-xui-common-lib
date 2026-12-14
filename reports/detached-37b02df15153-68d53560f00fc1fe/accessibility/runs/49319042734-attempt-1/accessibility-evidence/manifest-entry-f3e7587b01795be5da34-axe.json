@@ -1,0 +1,40 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-229c1c1e5167d7f0c1a1",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "axe",
+  "feature": "advanced filter",
+  "pageState": "text and email validation errors",
+  "status": "issues-found",
+  "reviewCount": 0,
+  "reviewRules": [],
+  "findings": [
+    {
+      "rule": "heading-order",
+      "targets": [
+        "[\"#name-label\"]"
+      ],
+      "summary": "Heading levels should only increase by one",
+      "anchor": "issue-1"
+    }
+  ],
+  "violationCount": 1,
+  "rules": [
+    "heading-order"
+  ],
+  "targets": [
+    "[\"#name-label\"]"
+  ],
+  "testTitle": "advanced filter — text and email validation errors",
+  "attachmentPrefix": "axe",
+  "htmlFileName": "f3e7587b01795be5da34-axe.html",
+  "jsonFileName": "f3e7587b01795be5da34-axe.json",
+  "screenshotFileName": "f3e7587b01795be5da34-axe.png",
+  "assetFileNames": [
+    "f3e7587b01795be5da34-axe-style-1.css"
+  ]
+}
