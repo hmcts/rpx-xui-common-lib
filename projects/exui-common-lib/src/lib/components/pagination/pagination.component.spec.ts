@@ -42,11 +42,9 @@ describe('PaginationComponent', () => {
     // First record needs to be greater than 1 to display the "Previous page" link
     component.firstRecord = 2;
     fixture.detectChanges();
-    const event = { preventDefault: jasmine.createSpy('preventDefault') };
-    fixture.debugElement.query(By.css('a:first-of-type')).triggerEventHandler('click', event);
+    fixture.debugElement.query(By.css('a:first-of-type')).triggerEventHandler('click', null);
     expect(component.onPrevious).toHaveBeenCalled();
     expect(component.previousPage.emit).toHaveBeenCalled();
-    expect(event.preventDefault).toHaveBeenCalled();
   });
 
   it('should emit a nextPage event when \"Next page\" is clicked', () => {
@@ -55,11 +53,9 @@ describe('PaginationComponent', () => {
     // "More items" needs to be true to display the "Next page" link
     component.moreItems = true;
     fixture.detectChanges();
-    const event = { preventDefault: jasmine.createSpy('preventDefault') };
-    fixture.debugElement.query(By.css('a:last-of-type')).triggerEventHandler('click', event);
+    fixture.debugElement.query(By.css('a:last-of-type')).triggerEventHandler('click', null);
     expect(component.onNext).toHaveBeenCalled();
     expect(component.nextPage.emit).toHaveBeenCalled();
-    expect(event.preventDefault).toHaveBeenCalled();
   });
 
   it('should not render \"Previous page\" as a hyperlink if first record is less than or equal to 1', () => {

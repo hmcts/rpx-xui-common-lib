@@ -65,10 +65,10 @@
                 </td>
                 <td class="govuk-table__cell">
                   @if (isToBeRemoved(sharedCase.caseId, user) | async) {
-                    <strong class="govuk-tag govuk-tag--red">{{'To be removed' | rpxTranslate}}</strong>
+                    <span class="hmcts-badge hmcts-badge--red">{{'To be removed' | rpxTranslate}}</span>
                   }
                   @if (isToBeAdded(sharedCase.caseId, user) | async) {
-                    <strong class="govuk-tag govuk-tag--green">{{'To be added' | rpxTranslate}}</strong>
+                    <span class="hmcts-badge">{{'To be added' | rpxTranslate}}</span>
                   }
                 </td>
               </tr>

@@ -273,7 +273,8 @@ test configuration.
 Playwright tests
 ----------------
 
-Install the required browsers:
+The workspace pins Playwright to 1.66.0. Install the browser binaries for the
+locked runner:
 
     yarn playwright install chromium firefox webkit
 
