@@ -1,0 +1,31 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-a4b13bc69a6f29f33f29",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "summary",
+  "feature": "lifecycle",
+  "pageState": "standalone bilingual service message",
+  "violationCount": 0,
+  "reviewCount": 1,
+  "reviewRules": [
+    "color-contrast"
+  ],
+  "status": "needs-review",
+  "summary": "3 engine(s), 0 known issue(s), 0 unexpected issue(s), 1 node(s) needing investigation, 0 behavioral check(s)",
+  "rules": [],
+  "targets": [
+    "http://localhost:4200/coverage/lifecycle?fixture=standalone"
+  ],
+  "testTitle": "lifecycle — standalone bilingual service message",
+  "attachmentPrefix": "lifecycle-standalone-bilingual-service-message-page-summary",
+  "htmlFileName": "7e17cb8a33414ba58576-lifecycle-standalone-bilingual-service-message-page-summary.html",
+  "jsonFileName": "7e17cb8a33414ba58576-lifecycle-standalone-bilingual-service-message-page-summary.json",
+  "screenshotFileName": "7e17cb8a33414ba58576-lifecycle-standalone-bilingual-service-message-page-summary.png",
+  "assetFileNames": [
+    "7e17cb8a33414ba58576-lifecycle-standalone-bilingual-service-message-page-summary-style-1.css"
+  ]
+}

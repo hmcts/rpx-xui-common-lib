@@ -1,0 +1,58 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-229c1c1e5167d7f0c1a1",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "wave-like",
+  "feature": "advanced filter",
+  "pageState": "text and email validation errors",
+  "violationCount": 3,
+  "rules": [
+    "heading-order",
+    "duplicate-id",
+    "duplicate-id"
+  ],
+  "targets": [
+    "#name-label",
+    "#name",
+    "#email"
+  ],
+  "testTitle": "advanced filter — text and email validation errors",
+  "attachmentPrefix": "wave-like",
+  "status": "issues-found",
+  "htmlFileName": "f3e7587b01795be5da34-wave-like.html",
+  "jsonFileName": "f3e7587b01795be5da34-wave-like.json",
+  "screenshotFileName": "f3e7587b01795be5da34-wave-like.png",
+  "findings": [
+    {
+      "rule": "heading-order",
+      "targets": [
+        "#name-label"
+      ],
+      "summary": "Heading level jumps from h1 to h3.",
+      "anchor": "issue-1"
+    },
+    {
+      "rule": "duplicate-id",
+      "targets": [
+        "#name"
+      ],
+      "summary": "Duplicate id \"name\" appears 2 times.",
+      "anchor": "issue-2"
+    },
+    {
+      "rule": "duplicate-id",
+      "targets": [
+        "#email"
+      ],
+      "summary": "Duplicate id \"email\" appears 2 times.",
+      "anchor": "issue-3"
+    }
+  ],
+  "assetFileNames": [
+    "f3e7587b01795be5da34-wave-like-style-1.css"
+  ]
+}

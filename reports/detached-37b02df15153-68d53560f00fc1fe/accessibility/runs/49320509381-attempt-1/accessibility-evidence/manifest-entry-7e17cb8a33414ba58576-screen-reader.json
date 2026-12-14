@@ -1,0 +1,25 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-a4b13bc69a6f29f33f29",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "screen-reader",
+  "feature": "lifecycle",
+  "pageState": "standalone bilingual service message",
+  "violationCount": 0,
+  "status": "passed",
+  "rules": [],
+  "targets": [],
+  "testTitle": "lifecycle — standalone bilingual service message",
+  "attachmentPrefix": "screen-reader",
+  "htmlFileName": "7e17cb8a33414ba58576-screen-reader.html",
+  "jsonFileName": "7e17cb8a33414ba58576-screen-reader.json",
+  "screenshotFileName": "7e17cb8a33414ba58576-screen-reader.png",
+  "findings": [],
+  "assetFileNames": [
+    "7e17cb8a33414ba58576-screen-reader-style-1.css"
+  ]
+}

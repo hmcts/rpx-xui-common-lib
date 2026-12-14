@@ -1,0 +1,40 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-65b952c22a370aa72000",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "axe",
+  "feature": "advanced filter",
+  "pageState": "maximum-selection error",
+  "status": "issues-found",
+  "reviewCount": 0,
+  "reviewRules": [],
+  "findings": [
+    {
+      "rule": "heading-order",
+      "targets": [
+        "[\"#categories-label\"]"
+      ],
+      "summary": "Heading levels should only increase by one",
+      "anchor": "issue-1"
+    }
+  ],
+  "violationCount": 1,
+  "rules": [
+    "heading-order"
+  ],
+  "targets": [
+    "[\"#categories-label\"]"
+  ],
+  "testTitle": "advanced filter — maximum-selection error",
+  "attachmentPrefix": "axe",
+  "htmlFileName": "7817bc2abbf6b8acae85-axe.html",
+  "jsonFileName": "7817bc2abbf6b8acae85-axe.json",
+  "screenshotFileName": "7817bc2abbf6b8acae85-axe.png",
+  "assetFileNames": [
+    "7817bc2abbf6b8acae85-axe-style-1.css"
+  ]
+}

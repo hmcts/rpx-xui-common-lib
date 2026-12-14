@@ -1,0 +1,29 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-a4b13bc69a6f29f33f29",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "axe",
+  "feature": "lifecycle",
+  "pageState": "standalone bilingual service message",
+  "status": "needs-review",
+  "reviewCount": 1,
+  "reviewRules": [
+    "color-contrast"
+  ],
+  "findings": [],
+  "violationCount": 0,
+  "rules": [],
+  "targets": [],
+  "testTitle": "lifecycle — standalone bilingual service message",
+  "attachmentPrefix": "axe",
+  "htmlFileName": "7e17cb8a33414ba58576-axe.html",
+  "jsonFileName": "7e17cb8a33414ba58576-axe.json",
+  "screenshotFileName": "7e17cb8a33414ba58576-axe.png",
+  "assetFileNames": [
+    "7e17cb8a33414ba58576-axe-style-1.css"
+  ]
+}

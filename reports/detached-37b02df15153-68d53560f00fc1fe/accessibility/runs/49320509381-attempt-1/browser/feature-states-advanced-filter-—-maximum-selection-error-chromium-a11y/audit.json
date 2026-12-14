@@ -1,0 +1,74 @@
+{
+  "title": "advanced filter — maximum-selection error",
+  "url": "http://localhost:4200/coverage/advanced-filter?contract=limits&persistence=session",
+  "audit": {
+    "project": "chromium-a11y",
+    "browserVersion": "160.0.8195.19",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "retry": 0,
+    "repeatEachIndex": 0,
+    "scope": "Full-page. All default axe rules; WebApp WAVE-like and screen-reader-like heuristics. No exclusions or known-violation waivers."
+  },
+  "outcomes": [
+    {
+      "engine": "axe",
+      "status": "issues-found",
+      "reviewCount": 0,
+      "reviewRules": [],
+      "issueCount": 1,
+      "rules": [
+        "heading-order"
+      ]
+    },
+    {
+      "engine": "wave-like",
+      "status": "issues-found",
+      "issueCount": 1,
+      "rules": [
+        "heading-order"
+      ]
+    },
+    {
+      "engine": "screen-reader",
+      "status": "passed",
+      "issueCount": 0,
+      "rules": []
+    }
+  ],
+  "incompleteCount": 0,
+  "published": {
+    "context": {
+      "scenarioId": "d45d9ddca158fa8a2748-65b952c22a370aa72000",
+      "persona": "synthetic demo user",
+      "language": "en",
+      "authentication": "none",
+      "dataMode": "local synthetic fixtures"
+    },
+    "engine": "summary",
+    "feature": "advanced filter",
+    "pageState": "maximum-selection error",
+    "violationCount": 2,
+    "reviewCount": 0,
+    "reviewRules": [],
+    "status": "issues-found",
+    "summary": "3 engine(s), 0 known issue(s), 2 unexpected issue(s), 0 node(s) needing investigation, 0 behavioral check(s)",
+    "rules": [
+      "axe:heading-order",
+      "wave-like:heading-order"
+    ],
+    "targets": [
+      "http://localhost:4200/coverage/advanced-filter?contract=limits&persistence=session"
+    ],
+    "testTitle": "advanced filter — maximum-selection error",
+    "attachmentPrefix": "advanced-filter-maximum-selection-error-page-summary",
+    "htmlFileName": "7817bc2abbf6b8acae85-advanced-filter-maximum-selection-error-page-summary.html",
+    "jsonFileName": "7817bc2abbf6b8acae85-advanced-filter-maximum-selection-error-page-summary.json",
+    "screenshotFileName": "7817bc2abbf6b8acae85-advanced-filter-maximum-selection-error-page-summary.png",
+    "assetFileNames": [
+      "7817bc2abbf6b8acae85-advanced-filter-maximum-selection-error-page-summary-style-1.css"
+    ]
+  }
+}

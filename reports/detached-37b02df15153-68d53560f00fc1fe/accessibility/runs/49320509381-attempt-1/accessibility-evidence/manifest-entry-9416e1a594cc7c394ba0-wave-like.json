@@ -1,0 +1,25 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-f0da1badef792dbf86a8",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "wave-like",
+  "feature": "find person",
+  "pageState": "expanded judicial suggestions",
+  "violationCount": 0,
+  "rules": [],
+  "targets": [],
+  "testTitle": "find person — expanded judicial suggestions",
+  "attachmentPrefix": "wave-like",
+  "status": "passed",
+  "htmlFileName": "9416e1a594cc7c394ba0-wave-like.html",
+  "jsonFileName": "9416e1a594cc7c394ba0-wave-like.json",
+  "screenshotFileName": "9416e1a594cc7c394ba0-wave-like.png",
+  "findings": [],
+  "assetFileNames": [
+    "9416e1a594cc7c394ba0-wave-like-style-1.css"
+  ]
+}

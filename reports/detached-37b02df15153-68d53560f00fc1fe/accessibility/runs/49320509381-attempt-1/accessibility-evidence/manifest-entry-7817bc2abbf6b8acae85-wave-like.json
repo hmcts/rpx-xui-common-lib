@@ -1,0 +1,38 @@
+{
+  "context": {
+    "scenarioId": "d45d9ddca158fa8a2748-65b952c22a370aa72000",
+    "persona": "synthetic demo user",
+    "language": "en",
+    "authentication": "none",
+    "dataMode": "local synthetic fixtures"
+  },
+  "engine": "wave-like",
+  "feature": "advanced filter",
+  "pageState": "maximum-selection error",
+  "violationCount": 1,
+  "rules": [
+    "heading-order"
+  ],
+  "targets": [
+    "#categories-label"
+  ],
+  "testTitle": "advanced filter — maximum-selection error",
+  "attachmentPrefix": "wave-like",
+  "status": "issues-found",
+  "htmlFileName": "7817bc2abbf6b8acae85-wave-like.html",
+  "jsonFileName": "7817bc2abbf6b8acae85-wave-like.json",
+  "screenshotFileName": "7817bc2abbf6b8acae85-wave-like.png",
+  "findings": [
+    {
+      "rule": "heading-order",
+      "targets": [
+        "#categories-label"
+      ],
+      "summary": "Heading level jumps from h1 to h3.",
+      "anchor": "issue-1"
+    }
+  ],
+  "assetFileNames": [
+    "7817bc2abbf6b8acae85-wave-like-style-1.css"
+  ]
+}
