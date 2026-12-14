@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "renovate/yarn-monorepo",
+  "branchSlug": "renovate-yarn-monorepo-281958121165d41f",
+  "runKey": "49326363421-attempt-1",
+  "runId": "49326363421",
+  "runAttempt": "1",
+  "sha": "518990911a1aa284989ba5f23741e9db4136336f",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/49326363421/attempts/1",
+  "createdAt": "2026-12-14T15:55:52.993Z"
+}
