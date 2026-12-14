@@ -72,7 +72,7 @@ Start the demo and open it automatically:
     yarn start
 
 The demo is a development and test host. It is not a production deployment of
-the common library.
+the common  library.
 
 
 Build the library
