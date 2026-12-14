@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "exui-5630",
       "branchSlug": "exui-5630-0b0449efa6b3fcf7",
+      "runKey": "49292239690-attempt-1",
+      "runId": "49292239690",
+      "runAttempt": "1",
+      "sha": "9c1f9b4c56cf0a91da137bfc329c52c7ed687684",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/49292239690/attempts/1",
+      "createdAt": "2026-12-14T13:11:45.084Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "exui-5630",
+      "branchSlug": "exui-5630-0b0449efa6b3fcf7",
       "runKey": "45848391455-attempt-1",
       "runId": "45848391455",
       "runAttempt": "1",
