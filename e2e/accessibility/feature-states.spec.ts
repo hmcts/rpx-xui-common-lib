@@ -196,7 +196,7 @@ test('address — selected address', async ({ page }, testInfo) => {
 
 test('address — manual international entry', async ({ page }, testInfo) => {
   await page.goto('/coverage/address');
-  await page.getByRole('link', { name: 'I can\'t enter a UK postcode', exact: true }).click();
+  await page.getByRole('button', { name: 'I can\'t enter a UK postcode', exact: true }).click();
   await page.getByRole('radio', { name: 'No', exact: true }).check();
   await expect(page.getByLabel('Country', { exact: true })).toBeVisible();
   await expect(page.getByLabel('Postcode (Optional)', { exact: true })).toBeVisible();

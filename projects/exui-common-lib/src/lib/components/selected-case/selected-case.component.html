@@ -57,10 +57,10 @@
                 <td id="user-email-{{ userIdSetter(canCancel(sharedCase.caseId, user) | async, idx) }}" class="govuk-table__cell">{{ user.email }}</td>
                 <td class="govuk-table__cell">
                   @if (canRemove(sharedCase.caseId, user) | async) {
-                    <a (click)="onRemove(user, sharedCase); $event.preventDefault()" href="#">{{'Remove' | rpxTranslate}} <span class="govuk-visually-hidden">{{ user.firstName + ' ' + user.lastName }} {{'from case' | rpxTranslate}}</span></a>
+                    <button type="button" class="govuk-link xuilib-link-button" (click)="onRemove(user, sharedCase); $event.preventDefault()">{{'Remove' | rpxTranslate}} <span class="govuk-visually-hidden">{{ user.firstName + ' ' + user.lastName }} {{'from case' | rpxTranslate}}</span></button>
                   }
                   @if (canCancel(sharedCase.caseId, user) | async) {
-                    <a (click)="onCancel(user, sharedCase); $event.preventDefault()" href="#">{{'Cancel' | rpxTranslate}} <span class="govuk-visually-hidden">{{'adding' | rpxTranslate}} {{ user.firstName + ' ' + user.lastName }} {{'to case' | rpxTranslate}}</span></a>
+                    <button type="button" class="govuk-link xuilib-link-button" (click)="onCancel(user, sharedCase); $event.preventDefault()">{{'Cancel' | rpxTranslate}} <span class="govuk-visually-hidden">{{'adding' | rpxTranslate}} {{ user.firstName + ' ' + user.lastName }} {{'to case' | rpxTranslate}}</span></button>
                   }
                 </td>
                 <td class="govuk-table__cell">

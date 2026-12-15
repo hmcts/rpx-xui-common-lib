@@ -561,7 +561,7 @@ describe('SelectedCaseComponent', () => {
     component.removeUserFromCaseToggleOn = true;
     fixture.detectChanges();
     const userActionLink = fixture.nativeElement.querySelectorAll(
-      '.govuk-accordion__section-content tbody tr td a'
+      '.govuk-accordion__section-content tbody tr td button'
     );
     expect(userActionLink.length).toEqual(1);
     expect(userActionLink[0].textContent).toContain('Remove');
@@ -610,7 +610,7 @@ describe('SelectedCaseComponent', () => {
     component.shareCases$ = of(shareCases);
     fixture.detectChanges();
     const userActionLink = fixture.nativeElement.querySelectorAll(
-      '.govuk-accordion__section-content tbody tr td a'
+      '.govuk-accordion__section-content tbody tr td button'
     );
     expect(userActionLink.length).toEqual(1);
     expect(userActionLink[0].textContent).toContain('Cancel');
@@ -662,7 +662,7 @@ describe('SelectedCaseComponent', () => {
     fixture.detectChanges();
 
     const userActionLink = fixture.nativeElement.querySelector(
-      '.govuk-accordion__section-content tbody tr td a'
+      '.govuk-accordion__section-content tbody tr td button'
     );
     expect(userActionLink.textContent).toContain('Cancel');
     userActionLink.click();
@@ -720,7 +720,7 @@ describe('SelectedCaseComponent', () => {
     });
     fixture.detectChanges();
     const userActionLink = fixture.nativeElement.querySelector(
-      '.govuk-accordion__section-content tbody tr:nth-of-type(2) td a'
+      '.govuk-accordion__section-content tbody tr:nth-of-type(2) td button'
     );
     expect(userActionLink.textContent).toContain('Cancel');
   });
@@ -757,7 +757,7 @@ describe('SelectedCaseComponent', () => {
     fixture.detectChanges();
 
     const userActionLink = fixture.nativeElement.querySelector(
-      '.govuk-accordion__section-content tbody tr td a'
+      '.govuk-accordion__section-content tbody tr td button'
     );
     expect(userActionLink.textContent).toContain('Remove');
     userActionLink.click();

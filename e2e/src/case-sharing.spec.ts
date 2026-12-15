@@ -30,12 +30,12 @@ test('adding a user synchronizes both cases without duplicate assignments', asyn
 test('canceling one pending share preserves the other and canceling both blocks continue', async ({ page }) => {
   const sharing = new CaseSharingPage(page);
   await sharing.addSam();
-  await sharing.case('DEMO-001').getByRole('link', { name: 'Cancel adding Sam Morgan to case' }).click();
+  await sharing.case('DEMO-001').getByRole('button', { name: 'Cancel adding Sam Morgan to case' }).click();
   await expect(sharing.case('DEMO-001').getByRole('row', { name: /Sam Morgan/ })).toHaveCount(0);
   await expect(sharing.case('DEMO-002').getByRole('row', { name: /Sam Morgan/ })).toContainText('To be added');
   await expect.poll(async () => (await sharing.state()).map((item) => ({ id: item.caseId, pending: item.pendingShares.map((user) => user.idamId) })))
     .toEqual([{ id: 'DEMO-001', pending: [] }, { id: 'DEMO-002', pending: ['demo-sam'] }]);
-  await sharing.case('DEMO-002').getByRole('link', { name: 'Cancel adding Sam Morgan to case' }).click();
+  await sharing.case('DEMO-002').getByRole('button', { name: 'Cancel adding Sam Morgan to case' }).click();
   await page.getByRole('button', { name: 'Continue', exact: true }).click();
   await expect(page.getByRole('alert')).toContainText('You have not requested any changes to case sharing');
   await expect.poll(async () => (await sharing.state()).map((item) => item.pendingShares)).toEqual([[], []]);
@@ -54,7 +54,7 @@ test('deselect emits the removed case and protects the final selected case', asy
 
 test('removing the only assignee blocks continue until a replacement reaches confirmation', async ({ page }) => {
   const sharing = new CaseSharingPage(page);
-  await sharing.case('DEMO-001').getByRole('link', { name: 'Remove Alex Taylor from case' }).click();
+  await sharing.case('DEMO-001').getByRole('button', { name: 'Remove Alex Taylor from case' }).click();
   await expect(sharing.case('DEMO-001').getByRole('row', { name: /Alex Taylor/ })).toContainText('To be removed');
   await page.getByRole('button', { name: 'Continue', exact: true }).click();
   await expect(page.getByRole('alert')).toContainText('At least one person must be assigned to each case');

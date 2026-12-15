@@ -24,9 +24,9 @@
 
   <div>
     @if (enableAddLocationButton) {
-      <a href="#" (click)="addLocation(); $event.preventDefault()" class="govuk-button add-location-button" data-module="govuk-button">
+      <button type="button" (click)="addLocation(); $event.preventDefault()" class="govuk-button add-location-button" data-module="govuk-button">
         Add location
-      </a>
+      </button>
     }
   </div>
 
@@ -34,9 +34,9 @@
     <ul class="hmcts-filter-tags selection-container">
       @for (selection of selectedLocations; track selection) {
         <li class="location-selection" >
-          <a class="hmcts-filter__tag" href="#" (click)="removeLocation(selection); $event.preventDefault()">
+          <button type="button" class="hmcts-filter__tag" (click)="removeLocation(selection); $event.preventDefault()">
             {{ selection[propertyNameFilter] }}
-          </a>
+          </button>
         </li>
       }
     </ul>

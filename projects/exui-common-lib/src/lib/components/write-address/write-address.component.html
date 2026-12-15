@@ -47,8 +47,8 @@
         </div>
       }
       @if (!shouldShowDetailFields() || (!startedInternational && !addressChosen)) {
-        <a class="manual-link govuk-link"
-        (click)="blankAddress(); $event.preventDefault()" href="#">I can't enter a UK postcode</a>
+        <button type="button" class="manual-link govuk-link xuilib-link-button"
+        (click)="blankAddress(); $event.preventDefault()">I can't enter a UK postcode</button>
       }
     </div>
   }

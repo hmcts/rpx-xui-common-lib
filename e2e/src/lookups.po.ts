@@ -69,11 +69,11 @@ export class LookupsPage {
   }
 
   public async addLocation(): Promise<void> {
-    await this.page.getByRole('link', { name: 'Add location', exact: true }).click();
+    await this.page.getByRole('button', { name: 'Add location', exact: true }).click();
   }
 
   public async removeLocation(name: string): Promise<void> {
-    await this.page.getByRole('link', { name, exact: true }).click();
+    await this.page.getByRole('button', { name, exact: true }).click();
   }
 
   public async searchVenue(term: string): Promise<void> {
@@ -94,11 +94,11 @@ export class LookupsPage {
   }
 
   public async addWorkType(): Promise<void> {
-    await this.page.getByRole('link', { name: 'Add work type', exact: true }).click();
+    await this.page.getByRole('button', { name: 'Add work type', exact: true }).click();
   }
 
   public async removeWorkType(name: string): Promise<void> {
-    await this.page.getByRole('link', { name, exact: true }).click();
+    await this.page.getByRole('button', { name, exact: true }).click();
   }
 
   public async searchTaskName(term: string): Promise<void> {

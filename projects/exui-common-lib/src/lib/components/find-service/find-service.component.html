@@ -15,12 +15,12 @@
         (optionChanged)="onOptionSelected($event)">
       </exui-search-service>
       @if (field?.enableAddButton) {
-        <a href="#" (click)="addOption(tempSelectedService); $event.preventDefault()"
+        <button type="button" (click)="addOption(tempSelectedService); $event.preventDefault()"
           class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0" data-module="govuk-button"
           id="add-service">
           {{ 'Add' | rpxTranslate}}
           <span class="govuk-visually-hidden">{{'service' | rpxTranslate}}</span>
-        </a>
+        </button>
       }
     </div>
   </div>
@@ -28,9 +28,9 @@
     <ul class="hmcts-filter-tags selection-container">
       @for (selection of selectedServices; track selection) {
         <li class="location-selection">
-          <a class="hmcts-filter__tag" href="#" (click)="removeOption(selection); $event.preventDefault()">
+          <button type="button" class="hmcts-filter__tag" (click)="removeOption(selection); $event.preventDefault()">
             {{ selection.label  | rpxTranslate }}
-          </a>
+          </button>
         </li>
       }
     </ul>

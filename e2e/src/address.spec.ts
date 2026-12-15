@@ -71,7 +71,7 @@ test('HTTP 500 lookup clears address options and preserves the empty contract', 
 test('manual international entry updates real nested controls and toggles country and postcode labels', async ({ page }) => {
   await page.goto('/coverage/address');
   const address = new AddressPage(page);
-  await page.getByRole('link', { name: 'I can\'t enter a UK postcode', exact: true }).click();
+  await page.getByRole('button', { name: 'I can\'t enter a UK postcode', exact: true }).click();
   await page.getByRole('radio', { name: 'No', exact: true }).check();
   await page.getByLabel('Building and Street', { exact: true }).fill('20 Example Avenue');
   await page.getByLabel('Town or City', { exact: true }).fill('Paris');

@@ -36,7 +36,7 @@ test('selected case component emits synchronize output when a user is removed', 
   const selectedCases = new SelectedCasePage(page);
   await selectedCases.open('direct');
   await selectedCases.case('DEMO-001').getByRole('button', { name: 'Expand or Collapse' }).click();
-  await selectedCases.case('DEMO-001').getByRole('link', { name: 'Remove Alex Taylor from case' }).click();
+  await selectedCases.case('DEMO-001').getByRole('button', { name: 'Remove Alex Taylor from case' }).click();
   await expect(page.getByTestId('selected-case-synchronized')).toContainText('demo-alex');
   await expect(page.getByTestId('selected-case-synchronized')).toContainText('pendingUnshares');
 });

@@ -1,0 +1,27 @@
+@use "govuk-frontend/dist/govuk/base" as *;
+
+// Styles a <button> that performs an in-page action (rather than navigating)
+// so that it looks like a GOV.UK link, without a visited state.
+//
+// `@use` this module at the top of a component stylesheet, before any other
+// styles, so that component rules (e.g. display, font-size) can still
+// override these defaults.
+.xuilib-link-button {
+  @include govuk-link-common;
+  @include govuk-link-style-no-visited-state;
+
+  // Buttons never match :link/:visited, so set the default link colour here.
+  color: govuk-functional-colour(link);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  text-align: inherit;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
