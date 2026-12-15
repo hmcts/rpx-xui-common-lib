@@ -1,6 +1,6 @@
 {
   "name": "@hmcts/rpx-xui-common-lib",
-  "version": "3.2.30",
+  "version": "3.2.30-5630.1",
   "engines": {
     "node": ">=24.22.2"
   },
@@ -48,7 +48,7 @@
     "govuk-frontend": "5.13.0",
     "launchdarkly-js-client-sdk": "3.9.6",
     "ngx-pagination": "^6.0.3",
-    "rpx-xui-translation": "1.2.19",
+    "rpx-xui-translation": "1.2.19-5630.2",
     "rxjs": "^7.8.2",
     "tslib": "^2.8.1",
     "zone.js": "0.16.2"
@@ -91,9 +91,6 @@
     "ts-node": "^10.9.2",
     "tslint": "~6.1.0",
     "typescript": "~5.8.3"
-  },
-  "resolutions": {
-    "tar": "7.5.22"
   },
   "packageManager": "yarn@4.5.3"
 }
