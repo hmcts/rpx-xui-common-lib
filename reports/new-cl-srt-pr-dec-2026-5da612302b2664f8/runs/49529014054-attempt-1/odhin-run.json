@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "new-cl-srt-pr-dec-2026",
+  "branchSlug": "new-cl-srt-pr-dec-2026-5da612302b2664f8",
+  "runKey": "49529014054-attempt-1",
+  "runId": "49529014054",
+  "runAttempt": "1",
+  "sha": "2effc5c7f5432a2212cc1904a24b948a3a236d16",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/49529014054/attempts/1",
+  "createdAt": "2026-12-15T11:33:13.349Z"
+}
