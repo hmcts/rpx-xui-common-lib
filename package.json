@@ -1,6 +1,6 @@
 {
   "name": "@hmcts/rpx-xui-common-lib",
-  "version": "3.2.29-5630.1",
+  "version": "3.2.30-5630.1",
   "engines": {
     "node": ">=24.22.2"
   },
@@ -44,10 +44,11 @@
     "@angular/router": "20.3.35",
     "@ng-idle/core": "^16.0.0",
     "@ng-idle/keepalive": "^16.0.0",
+    "dompurify": "^3.5.0",
     "govuk-frontend": "5.13.0",
     "launchdarkly-js-client-sdk": "3.9.6",
     "ngx-pagination": "^6.0.3",
-    "rpx-xui-translation": "1.2.19-5630.1",
+    "rpx-xui-translation": "1.2.19-5630.2",
     "rxjs": "^7.8.2",
     "tslib": "^2.8.1",
     "zone.js": "0.16.2"
@@ -64,7 +65,7 @@
     "@angular/compiler-cli": "20.3.35",
     "@angular/language-service": "20.3.35",
     "@axe-core/playwright": "4.10.2",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.66.0",
     "@types/jasmine": "~5.1.0",
     "@types/node": "^20.19.0",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
@@ -85,7 +86,7 @@
     "ng-packagr": "20.3.2",
     "node-html-parser": "^7.0.0",
     "odhin-reports-playwright": "patch:odhin-reports-playwright@npm%3A1.1.8#~/.yarn/patches/odhin-reports-playwright-npm-1.1.8-a445ed88b7.patch",
-    "playwright-core": "1.64.1",
+    "playwright-core": "1.66.0",
     "playwright-ng-schematics": "2.0.3",
     "ts-node": "^10.9.2",
     "tslint": "~6.1.0",
