@@ -1,5 +1,4 @@
-import { Component, Input, SecurityContext, ChangeDetectionStrategy } from '@angular/core';
-import { DomSanitizer } from '@angular/platform-browser';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { TCDocument } from '../../models';
 
 @Component({

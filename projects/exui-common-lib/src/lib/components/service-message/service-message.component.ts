@@ -1,5 +1,4 @@
-import { Component, EventEmitter, Input, Output, SecurityContext, ChangeDetectionStrategy } from '@angular/core';
-import { DomSanitizer } from '@angular/platform-browser';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceMessages } from '../../models/service-message.model';
 
 @Component({
