@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "test/EXUI-5327-lookup-composition-ids",
+  "branchSlug": "test-exui-5327-lookup-composition-ids-9c3940273046165d",
+  "runKey": "49813724610-attempt-1",
+  "runId": "49813724610",
+  "runAttempt": "1",
+  "sha": "e47204b1c8ab4a0ff8cab3df78b1da4e6506a76f",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/49813724610/attempts/1",
+  "createdAt": "2026-12-16T14:06:23.425Z"
+}
