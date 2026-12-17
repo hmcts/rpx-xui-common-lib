@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "exui-3755-remove-unused-scripts",
+  "branchSlug": "exui-3755-remove-unused-scripts-00c656e0cecd172c",
+  "runKey": "50005561395-attempt-1",
+  "runId": "50005561395",
+  "runAttempt": "1",
+  "sha": "ba7fb9238c3fa1c8b7bc14cc1663349d84fa360c",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/50005561395/attempts/1",
+  "createdAt": "2026-12-17T08:06:05.079Z"
+}
