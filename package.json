@@ -92,7 +92,7 @@
     "typescript": "~5.8.3"
   },
   "resolutions": {
-    "tar": "7.5.22"
+    "tar": "8.0.2"
   },
   "packageManager": "yarn@4.5.3"
 }
