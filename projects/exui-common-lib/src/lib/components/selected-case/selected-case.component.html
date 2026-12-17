@@ -41,6 +41,7 @@
       }
       @if (showUserAccessTable()) {
         <table class="govuk-table">
+          <caption class="govuk-table__caption govuk-visually-hidden">{{'Users with access to this case' | rpxTranslate}}</caption>
           <thead class="govuk-table__head">
             <tr class="govuk-table__row">
               <th id="{{buildElementId('name-heading')}}" class="govuk-table__header govuk-table-column-header" scope="col">{{'Name' | rpxTranslate}}</th>
