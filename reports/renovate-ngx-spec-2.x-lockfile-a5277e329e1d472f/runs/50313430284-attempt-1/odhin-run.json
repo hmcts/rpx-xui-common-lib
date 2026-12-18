@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "renovate/ngx-spec-2.x-lockfile",
+  "branchSlug": "renovate-ngx-spec-2.x-lockfile-a5277e329e1d472f",
+  "runKey": "50313430284-attempt-1",
+  "runId": "50313430284",
+  "runAttempt": "1",
+  "sha": "14bbf3908f02496b1ca7247d961ccb4325ac4c53",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/50313430284/attempts/1",
+  "createdAt": "2026-12-18T14:23:20.794Z"
+}
