@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "CME-1200-angular-22-upgrade",
       "branchSlug": "cme-1200-angular-22-upgrade-3bac34bfae87957e",
+      "runKey": "50312121008-attempt-1",
+      "runId": "50312121008",
+      "runAttempt": "1",
+      "sha": "8233729ac343cb5b7b5251bcb004d8a02b8f79d0",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/50312121008/attempts/1",
+      "createdAt": "2026-12-18T14:20:43.533Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "CME-1200-angular-22-upgrade",
+      "branchSlug": "cme-1200-angular-22-upgrade-3bac34bfae87957e",
       "runKey": "50311866293-attempt-1",
       "runId": "50311866293",
       "runAttempt": "1",
