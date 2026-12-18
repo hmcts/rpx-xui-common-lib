@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "CME-1200-angular-22-upgrade",
+  "branchSlug": "cme-1200-angular-22-upgrade-3bac34bfae87957e",
+  "runKey": "50311866293-attempt-1",
+  "runId": "50311866293",
+  "runAttempt": "1",
+  "sha": "22dde5dac7d5ac5f5416bcf4ba17a418f1892fc7",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/50311866293/attempts/1",
+  "createdAt": "2026-12-18T14:15:38.313Z"
+}
