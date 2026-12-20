@@ -7,6 +7,18 @@
       "reportType": "functional",
       "rawBranch": "renovate/core-js-3.x-lockfile",
       "branchSlug": "renovate-core-js-3.x-lockfile-d8d13873c731c6d7",
+      "runKey": "50688136648-attempt-1",
+      "runId": "50688136648",
+      "runAttempt": "1",
+      "sha": "5c44fa0df909c3676cf55dab8a8102af1f531f0b",
+      "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/50688136648/attempts/1",
+      "createdAt": "2026-12-20T22:29:47.356Z"
+    },
+    {
+      "schemaVersion": 2,
+      "reportType": "functional",
+      "rawBranch": "renovate/core-js-3.x-lockfile",
+      "branchSlug": "renovate-core-js-3.x-lockfile-d8d13873c731c6d7",
       "runKey": "50056517594-attempt-1",
       "runId": "50056517594",
       "runAttempt": "1",
