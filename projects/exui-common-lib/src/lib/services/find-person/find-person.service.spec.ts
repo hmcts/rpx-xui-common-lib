@@ -301,7 +301,7 @@ describe('FindAPersonService', () => {
       const findCaseworkersSpy = spyOn(service, 'findCaseworkers').and.returnValue(of(caseworkerPeople));
       const assignedUser = ['124'];
 
-      service.findByPersonRole('term', PersonRole.ALL, [], 'IA', true, assignedUser).subscribe((result) => {
+      service.findByPersonRole('term', PersonRole.ALL, 'IA', true, assignedUser).subscribe((result) => {
         expect(result).toEqual(judicialPeople.concat(caseworkerPeople));
       });
 
@@ -326,12 +326,11 @@ describe('FindAPersonService', () => {
       const mockSessionStorageService = jasmine.createSpyObj('mockSessionStorageService', ['setItem', 'getItem']);
       const service = new FindAPersonService(mockHttpService, mockSessionStorageService);
       const judicialPeople = [people[0], people[3]];
-      const selectedPersons = [people[3]];
       const findSpy = spyOn(service, 'find').and.returnValue(of(judicialPeople));
       const assignedUser = ['124'];
 
-      service.findByPersonRole('term', PersonRole.JUDICIAL, selectedPersons, 'IA', true, assignedUser).subscribe((result) => {
-        expect(result).toEqual([people[0]]);
+      service.findByPersonRole('term', PersonRole.JUDICIAL, 'IA', true, assignedUser).subscribe((result) => {
+        expect(result).toEqual(judicialPeople);
       });
 
       expect(findSpy).toHaveBeenCalledWith({
@@ -351,7 +350,7 @@ describe('FindAPersonService', () => {
       const findSpy = spyOn(service, 'findCaseworkers').and.returnValue(of(caseworkerPeople));
       const assignedUser = ['124'];
 
-      service.findByPersonRole('term', PersonRole.CTSC, [], 'IA', true, assignedUser).subscribe((result) => {
+      service.findByPersonRole('term', PersonRole.CTSC, 'IA', true, assignedUser).subscribe((result) => {
         expect(result).toEqual(caseworkerPeople);
       });
 
@@ -363,7 +362,7 @@ describe('FindAPersonService', () => {
         assignedUser
       });
 
-      service.findByPersonRole('term', PersonRole.LEGAL_OPERATIONS, [], 'IA', true, assignedUser).subscribe((result) => {
+      service.findByPersonRole('term', PersonRole.LEGAL_OPERATIONS, 'IA', true, assignedUser).subscribe((result) => {
         expect(result).toEqual(caseworkerPeople);
       });
 
@@ -375,7 +374,7 @@ describe('FindAPersonService', () => {
         assignedUser
       });
 
-      service.findByPersonRole('term', PersonRole.ADMIN, [], 'IA', true, assignedUser).subscribe((result) => {
+      service.findByPersonRole('term', PersonRole.ADMIN, 'IA', true, assignedUser).subscribe((result) => {
         expect(result).toEqual(caseworkerPeople);
       });
 
@@ -387,7 +386,7 @@ describe('FindAPersonService', () => {
         assignedUser
       });
 
-      service.findByPersonRole('term', PersonRole.ENFORCEMENT, [], 'IA', true, assignedUser).subscribe((result) => {
+      service.findByPersonRole('term', PersonRole.ENFORCEMENT, 'IA', true, assignedUser).subscribe((result) => {
         expect(result).toEqual(caseworkerPeople);
       });
 
