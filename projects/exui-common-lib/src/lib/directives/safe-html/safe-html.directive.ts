@@ -22,7 +22,9 @@ export class SafeHtmlDirective implements OnChanges {
     'href',
     'rel',
     'target',
-    'title'
+    'title',
+    'start',
+    'value'
   ];
 
   private readonly allowedTags = [
@@ -50,7 +52,7 @@ export class SafeHtmlDirective implements OnChanges {
     private readonly elementRef: ElementRef<HTMLElement>,
     private readonly renderer: Renderer2,
     @Inject(DOCUMENT) private readonly document: Document
-  ) {}
+  ) { }
 
   public ngOnChanges(): void {
     this.clearContent();
@@ -111,8 +113,19 @@ export class SafeHtmlDirective implements OnChanges {
     const safeElement = this.renderer.createElement(tagName);
 
     Array.from(sourceElement.attributes).forEach((attribute) => {
-      if (!this.allowedAttributes.includes(attribute.name.toLowerCase())) {
+      const attributeName = attribute.name.toLowerCase();
+      if (!this.allowedAttributes.includes(attributeName)) {
         return;
+      }
+
+      // Render HTML with correct handling for 'start' and 'value' attributes on ordered lists and list items
+      if (attributeName === 'start' || attributeName === 'value') {
+        const expectedTag = attributeName === 'start' ? 'ol' : 'li';
+        const isInteger = /^-?[0-9]+$/.test(attribute.value.trim());
+
+        if (tagName !== expectedTag || !isInteger) {
+          return;
+        }
       }
 
       this.renderer.setAttribute(

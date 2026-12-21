@@ -2,7 +2,7 @@ import { ChangeDetectorRef, Component, EventEmitter, Input, OnDestroy, OnInit, O
 import { FormControl, FormGroup } from '@angular/forms';
 import { Observable, Subscription } from 'rxjs';
 import { of } from 'rxjs/internal/observable/of';
-import { catchError, debounceTime, filter, switchMap, tap } from 'rxjs/operators';
+import { catchError, debounceTime, filter, map, switchMap, tap } from 'rxjs/operators';
 import { Person, PersonRole } from '../../models';
 import { FindAPersonService } from '../../services/find-person/find-person.service';
 
@@ -69,7 +69,14 @@ export class FindPersonComponent implements OnInit, OnDestroy {
 
   public filter(searchTerm: string): Observable<Person[]> {
     if (searchTerm && searchTerm.length > this.minSearchCharacters) {
-      return this.findPersonService.findByPersonRole(searchTerm, this.domain, this.selectedPersons, this.services, this.userIncluded, this.assignedUser);
+      const results = this.findPersonService.findByPersonRole(searchTerm, this.domain, this.services, this.userIncluded, this.assignedUser);
+      if (this.domain === PersonRole.JUDICIAL) {
+        return results.pipe(map((people) => {
+          const selectedIds = new Set(this.selectedPersons.map(({ id }) => id));
+          return people.filter(({ id }) => !selectedIds.has(id));
+        }));
+      }
+      return results;
     }
     return of([]);
   }

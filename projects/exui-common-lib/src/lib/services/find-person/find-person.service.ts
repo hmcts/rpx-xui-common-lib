@@ -96,14 +96,11 @@ export class FindAPersonService {
       { searchString: value, serviceCode: serviceId });
   }
 
-  public findByPersonRole(searchTerm: string, personRole: PersonRole, selectedPersons: Person[], services: string, userIncluded?: boolean, assignedUser?: string | string[]): Observable<Person[]> {
+  public findByPersonRole(searchTerm: string, personRole: PersonRole, services: string, userIncluded?: boolean, assignedUser?: string | string[]): Observable<Person[]> {
 
       switch (personRole) {
         case PersonRole.JUDICIAL: {
-          return this.findJudicialOrCTSCPeople(searchTerm, personRole, services, userIncluded, assignedUser).pipe(map((persons) => {
-            const ids: string[] = selectedPersons.map(({ id }) => id);
-            return persons.filter(({ id }) => !ids.includes(id));
-          }));
+          return this.findJudicialOrCTSCPeople(searchTerm, personRole, services, userIncluded, assignedUser);
         }
         case PersonRole.ALL: {
           return zip(

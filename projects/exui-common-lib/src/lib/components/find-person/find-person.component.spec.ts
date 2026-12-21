@@ -1,9 +1,9 @@
 import { Pipe, PipeTransform } from '@angular/core';
-import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
+import { ComponentFixture, fakeAsync, TestBed, tick, waitForAsync } from '@angular/core/testing';
 import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatOptionModule } from '@angular/material/core';
-import { of } from 'rxjs';
+import { of, Subject } from 'rxjs';
 import { Person, PersonRole } from '../../models';
 import { FindAPersonService } from '../../services/find-person/find-person.service';
 import { FindPersonComponent } from './find-person.component';
@@ -144,8 +144,24 @@ describe('FindPersonComponent', () => {
     };
     mockFindAPersonService.findByPersonRole.and.returnValue(of([mockPersonOne, mockPersonTwo, mockPersonThree]));
     component.filter('ast').subscribe(result => expect(result).toEqual([mockPersonOne, mockPersonTwo, mockPersonThree]));
-    expect(mockFindAPersonService.findByPersonRole).toHaveBeenCalledWith('ast', PersonRole.ALL, [], 'IA', false, undefined);
+    expect(mockFindAPersonService.findByPersonRole).toHaveBeenCalledWith('ast', PersonRole.ALL, 'IA', false, undefined);
   });
+
+  it('uses the current selection when judicial search results arrive', fakeAsync(() => {
+    const deselectedJudge: Person = { id: 'p1', name: 'First Judge', domain: PersonRole.JUDICIAL };
+    const selectedJudge: Person = { id: 'p2', name: 'Second Judge', domain: PersonRole.JUDICIAL };
+    const results = new Subject<Person[]>();
+    mockFindAPersonService.findByPersonRole.and.returnValue(results);
+    fixture.componentRef.setInput('domain', PersonRole.JUDICIAL);
+    fixture.componentRef.setInput('selectedPersons', [deselectedJudge]);
+    component.findPersonControl.setValue('judge');
+    tick(300);
+
+    fixture.componentRef.setInput('selectedPersons', [{ ...selectedJudge }]);
+    results.next([deselectedJudge, selectedJudge]);
+
+    expect(component.filteredOptions).toEqual([deselectedJudge]);
+  }));
 
   it('does nothing when no search term is specified', () => {
     component.filter('').subscribe(result => expect(result.length).toBe(0));
