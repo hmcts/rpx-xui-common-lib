@@ -2699,7 +2699,7 @@ __metadata:
     odhin-reports-playwright: "patch:odhin-reports-playwright@npm%3A1.1.8#~/.yarn/patches/odhin-reports-playwright-npm-1.1.8-a445ed88b7.patch"
     playwright-core: "npm:1.66.0"
     playwright-ng-schematics: "npm:2.0.3"
-    rpx-xui-translation: "npm:1.2.19-5630.2"
+    rpx-xui-translation: "npm:1.2.19-5630.3"
     rxjs: "npm:^7.8.2"
     ts-node: "npm:^10.9.2"
     tslib: "npm:^2.8.1"
@@ -13719,9 +13719,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rpx-xui-translation@npm:1.2.19-5630.2":
-  version: 1.2.19-5630.2
-  resolution: "rpx-xui-translation@npm:1.2.19-5630.2"
+"rpx-xui-translation@npm:1.2.19-5630.3":
+  version: 1.2.19-5630.3
+  resolution: "rpx-xui-translation@npm:1.2.19-5630.3"
   dependencies:
     dexie: "npm:^4.4.4"
     luxon: "npm:^2.5.2"
@@ -13730,7 +13730,7 @@ __metadata:
     "@angular/common": ^20.3.35
     "@angular/core": ^20.3.35
     rxjs: ^7.8.0
-  checksum: 10c0/b33a2a2a7b64e543b26409f426385158af7cc5bfffa0178f8197ef8e67ce0ab15b94d15efb1637bdd7510c2c083f79e35f5d4f443133bd1e4606bd35e1c01a31
+  checksum: 10c0/faa9f4a024f65d5d880333adaa98d4b78e7eff16e83d1a6217f9e755aeaeb57f2c69c5e8b8aa333c04cfc7426720d1ebb4a3162b79290a3a6f48773c9ad4326d
   languageName: node
   linkType: hard
 
