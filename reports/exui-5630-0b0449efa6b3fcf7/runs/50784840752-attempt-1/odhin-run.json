@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "reportType": "functional",
+  "rawBranch": "exui-5630",
+  "branchSlug": "exui-5630-0b0449efa6b3fcf7",
+  "runKey": "50784840752-attempt-1",
+  "runId": "50784840752",
+  "runAttempt": "1",
+  "sha": "7df869d7fb28fbaa4efeaf596125b3310fd56010",
+  "runUrl": "https://github.com/hmcts/rpx-xui-common-lib/actions/runs/50784840752/attempts/1",
+  "createdAt": "2026-12-21T11:01:47.031Z"
+}
