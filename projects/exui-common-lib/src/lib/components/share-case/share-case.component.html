@@ -73,7 +73,10 @@
   }
 </div>
 
-<div id="cases" [ngClass]="{'govuk-form-group--error': shareCaseErrorMessage.messages && shareCaseErrorMessage.messages.length > 0}">
+<!-- Focusable group so the error-summary link to #cases lands here and announces the error (WCAG 2.4.3, 3.3.1) -->
+<div id="cases" role="group" tabindex="-1" aria-labelledby="title-selected-cases"
+  [attr.aria-describedby]="shareCaseErrorMessage?.messages?.length > 0 && selectedCasesErrorMessageConfig ? selectedCasesErrorMessageConfig.id + '-error' : null"
+  [ngClass]="{'govuk-form-group--error': shareCaseErrorMessage.messages && shareCaseErrorMessage.messages.length > 0}">
   <h3 id="title-selected-cases" class="govuk-heading-m">
     {{'Selected cases' | rpxTranslate}}
   </h3>

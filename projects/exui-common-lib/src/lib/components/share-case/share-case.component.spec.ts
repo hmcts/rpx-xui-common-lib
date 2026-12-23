@@ -454,6 +454,23 @@ describe('ShareCaseComponent', () => {
     expect(router.navigate).not.toHaveBeenCalled();
   });
 
+  it('should make the selected cases group the focusable, error-described target of the error summary link', () => {
+    spyOn(component, 'setContinueAllowed').and.callFake(() => {
+      component.continueAllowed = false;
+    });
+    spyOn(router, 'navigate');
+    fixture.detectChanges();
+    component.selectedCasesErrorMessageConfig = { id: 'cases' };
+    fixture.nativeElement.querySelector('#btn-continue').click();
+    fixture.detectChanges();
+
+    const casesGroup: HTMLElement = fixture.nativeElement.querySelector('#cases');
+    expect(casesGroup.getAttribute('role')).toBe('group');
+    expect(casesGroup.getAttribute('tabindex')).toBe('-1');
+    // xuilib-gov-uk-error-message renders the message with id `${config.id}-error`
+    expect(casesGroup.getAttribute('aria-describedby')).toBe('cases-error');
+  });
+
   it('should navigate to the confirmation page if allowed to continue', () => {
     spyOn(component, 'setContinueAllowed').and.callFake(() => {
       component.continueAllowed = true;
