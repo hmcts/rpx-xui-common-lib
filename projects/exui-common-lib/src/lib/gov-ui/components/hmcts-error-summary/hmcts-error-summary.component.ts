@@ -46,6 +46,27 @@ export class HmctsErrorSummaryComponent implements AfterViewInit, OnChanges {
     }
   }
 
+  /**
+   * The link keeps a real fragment href so it is focusable and keyboard operable (Enter fires click). The default
+   * navigation is cancelled: with <base href="/"> a bare "#id" resolves to "/#id" and would leave the page.
+   */
+  public onLinkClick(event: Event, id: string): void {
+    event.preventDefault();
+    this.focusField(id);
+  }
+
+  /** Focuses the invalid field; a wrapper that cannot take focus (e.g. a form group) passes it to its first control. */
+  private focusField(id: string): void {
+    const target: HTMLElement | null = this.document.getElementById(id);
+    if (!target) {
+      return;
+    }
+    const focusable = 'input:not([type="hidden"]), select, textarea, button, a[href], [tabindex]';
+    const control: HTMLElement = target.matches(focusable) ? target : target.querySelector(focusable) ?? target;
+    control.scrollIntoView?.({ block: 'center' });
+    control.focus();
+  }
+
   public scrollTo(selector: any) {
     if (this.document.querySelector(`#${selector}`)) {
       const el = this.document.querySelector(`#${selector}`);

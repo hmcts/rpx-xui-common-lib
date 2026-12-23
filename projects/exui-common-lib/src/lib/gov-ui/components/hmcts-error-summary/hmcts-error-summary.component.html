@@ -9,7 +9,7 @@
         @for (message of messages; track message) {
           <li>
             @if (hasElement(message.id)) {
-              <a (click)="scrollTo(message.id)" [routerLink]="" [fragment]="message.id"
+              <a [attr.href]="'#' + message.id" (click)="onLinkClick($event, message.id)"
               >{{message.message | rpxTranslate}}</a>
             }
             @if (!hasElement(message.id)) {

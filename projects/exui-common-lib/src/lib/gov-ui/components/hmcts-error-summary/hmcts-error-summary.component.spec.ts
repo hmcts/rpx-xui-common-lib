@@ -53,6 +53,59 @@ describe('HmctsErrorSummaryComponent', () => {
     expect(input).toBeTruthy();
   });
 
+  describe('error links', () => {
+    let field: HTMLElement;
+
+    afterEach(() => field?.remove());
+
+    function el(tag: string, id: string, children: HTMLElement[] = [], tabindex?: string): HTMLElement {
+      const element = document.createElement(tag);
+      element.id = id;
+      if (tabindex) {
+        element.setAttribute('tabindex', tabindex);
+      }
+      children.forEach((child) => element.appendChild(child));
+      return element;
+    }
+
+    function renderWith(target: HTMLElement, id: string): HTMLAnchorElement {
+      const host = document.createElement('div');
+      host.appendChild(target);
+      field = host;
+      document.body.appendChild(host);
+      component.messages = [{ id, message: 'Fix this' }];
+      fixture.detectChanges();
+      return fixture.debugElement.query(By.css('.govuk-error-summary__list a')).nativeElement;
+    }
+
+    it('should render a focusable link with a fragment href', () => {
+      const link = renderWith(el('input', 'cases'), 'cases');
+      expect(link.getAttribute('href')).toBe('#cases');
+      link.focus();
+      expect(document.activeElement).toBe(link);
+    });
+
+    it('should move focus to the field and cancel navigation when activated', () => {
+      const link = renderWith(el('input', 'cases'), 'cases');
+      const event = new MouseEvent('click', { bubbles: true, cancelable: true });
+      link.dispatchEvent(event);
+      expect(event.defaultPrevented).toBe(true);
+      expect(document.activeElement?.id).toBe('cases');
+    });
+
+    it('should focus the first control when the target is a wrapper that cannot take focus', () => {
+      const link = renderWith(el('div', 'dob', [el('input', 'dob-day'), el('input', 'dob-month')]), 'dob');
+      link.click();
+      expect(document.activeElement?.id).toBe('dob-day');
+    });
+
+    it('should focus a wrapper that is itself focusable', () => {
+      const link = renderWith(el('div', 'cases', [el('input', 'inner')], '-1'), 'cases');
+      link.click();
+      expect(document.activeElement?.id).toBe('cases');
+    });
+  });
+
   it('should prefix document title with "Error:" when errors are set', () => {
     const doc = TestBed.inject(DOCUMENT) as any;
     doc.title = 'Add recipient';
